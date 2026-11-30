@@ -6,7 +6,7 @@ description: ''
 # Development Installation
 :::note
 Requirements: [Node.js](https://nodejs.org/en/download)\
-Optional requirements: [Docker](https://docs.docker.com/install/), [Docker Compose](https://docs.docker.com/compose/install/)
+Optional requirements: [Docker](https://docs.docker.com/install/), [Docker Compose](https://docs.docker.com/compose/install/), [FFmpeg](https://ffmpeg.org/download.html) - video thumbnails, [Poppler](https://poppler.freedesktop.org/) - pdf thumbnails 
 :::
 
 **Clone 4ga Boards repository into a directory of your choice**
