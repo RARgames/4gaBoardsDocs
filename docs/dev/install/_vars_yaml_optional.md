@@ -54,6 +54,10 @@
 - `NOTIFICATIONS_CLIENT_SECRET: notificationsClientSecret` - notifications client secret
 - `MAIL_SERVICE_INBOUND_EMAIL: localhost@inbound.4gaboards.com` - inbound email address (used mainly as a hint for correct email addresses for Email-to-Card)
 - `INSTANCE_NAME: localhost` - instance name (used mainly for notifications email subject)
+- `PUSH_NOTIFICATIONS_PUBLIC_KEY: public_key` - VAPID public key override for push notifications, by default the key is generated automatically by the 4ga Boards instance. You can generate it manually using `docker compose exec 4gaBoards node scripts/generate-vapid-keys.js`. Changing this will require all subscribers to resubscribe
+- `PUSH_NOTIFICATIONS_PRIVATE_KEY: private_key` - VAPID private key override for push notifications, by default the key is generated automatically by the 4ga Boards instance. You can generate it manually using `docker compose exec 4gaBoards node scripts/generate-vapid-keys.js`. Changing this will require all subscribers to resubscribe
+- `PUSH_NOTIFICATIONS_SUBJECT: mailto:app@example.com` - push notifications subject must be a valid mailto email address or HTTPS URL e.g. `mailto:app@example.com`
+- `PUSH_NOTIFICATIONS_TTL: 360` - push notifications time to live, defines how long to retry to deliver the notification, defaults to `360` - 1 hour
 
 #### HyperDx
 - `HYPERDX_ENABLED: false` - enable HyperDx integration, defaults to `false`
