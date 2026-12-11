@@ -31,6 +31,7 @@ export default {
         'settings',
         'view',
         'shortcuts',
+        'mobile-app',
       ],
       link: {
         type: 'generated-index',
